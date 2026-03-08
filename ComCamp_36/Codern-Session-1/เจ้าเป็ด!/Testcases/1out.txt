@@ -1,0 +1,4 @@
+Gender: G
+Age: 18
+Height: 190.14
+Weight: 67.3

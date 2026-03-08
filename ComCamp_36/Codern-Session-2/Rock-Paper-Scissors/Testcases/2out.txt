@@ -1,0 +1,10 @@
+Round 1
+Vieng W Max
+Fame W Gam
+Friend W Nano
+Kole W Win
+Round 2
+Vieng Max W Fame Gam
+Friend Nano W Kole Win
+Round 3
+Vieng Max Fame Gam W Friend Nano Kole Win

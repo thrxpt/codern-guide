@@ -1,0 +1,3 @@
+Original price: 500.00
+Discount applied: 30%
+Final price: 350.00
